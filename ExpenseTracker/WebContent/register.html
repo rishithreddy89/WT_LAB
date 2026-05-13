@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function validate() {
+    let name = document.forms["f"]["name"].value;
+    let email = document.forms["f"]["email"].value;
+    let password = document.forms["f"]["password"].value;
+    if(name=="" || email=="" || password=="") {
+        alert("All fields required");
+        return false;
+    }
+    return true;
+}
+</script>
+</head>
+<body>
+<h2>User Registration</h2>
+<form name="f" action="register" method="post" onsubmit="return validate()">
+<input type="text" name="name" placeholder="Enter Name"><br><br>
+<input type="email" name="email" placeholder="Enter Email"><br><br>
+<input type="password" name="password" placeholder="Enter Password"><br><br>
+<input type="submit" value="Register">
+</form>
+<a href="login.html">Login Here</a>
+</body>
+</html>
